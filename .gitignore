@@ -1,0 +1,106 @@
+# =========================
+# Top-level .gitignore
+# Generated to ignore common OS/editor, Node, Python, and build artifacts
+# =========================
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor/IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnp.cjs
+
+# Vite / build outputs
+dist/
+build/
+out/
+.vite/
+
+# TypeScript
+*.tsbuildinfo
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+
+# Dependency directories
+/.cache
+
+# Production
+/.next/
+.nuxt/
+
+# Coverage
+coverage/
+.nyc_output/
+.coverage
+coverage.xml
+htmlcov/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+ENV/
+env.bak/
+.venv/
+venv.bak/
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+.mypy_cache/
+.pytest_cache/
+
+# Environment variables / secrets
+.env
+.env.*
+*.local
+
+# Test output
+test-results/
+
+# Compiled output
+*.out
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Python bytecode
+*.pyc
+
+# Misc
+*.lock
+*.db
+*.sqlite
+
+# Project-specific
+# Ignore compiled python in solver-service (redundant with patterns above but explicit for this project)
+/solver-service/__pycache__/
+/solver-service/*.pyc
+
+# Ignore any node_modules in sub-projects (redundant but explicit)
+/**/node_modules/
+
+# JetBrains
+*.iml
